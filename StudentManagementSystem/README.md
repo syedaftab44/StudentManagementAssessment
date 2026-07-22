@@ -98,11 +98,9 @@ Ensure the following tools and runtimes are installed on your machine before run
 Clone the project repository to your local directory:
 
 ```bash
-git clone <repository-url>
+git clone <[repository-url](https://github.com/syedaftab44/StudentManagementAssessment.git)>
 cd StudentManagementSystem
 ```
-
-> **Note:** Replace `<repository-url>` with the actual GitHub repository URL.
 
 ---
 
